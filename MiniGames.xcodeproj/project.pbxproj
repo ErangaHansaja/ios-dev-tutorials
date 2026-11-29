@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C04A07A530A75C4500E2D870 /* TapFrenzyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04A07A430A75C4500E2D870 /* TapFrenzyApp.swift */; };
+		C04A07A530A75C4500E2D870 /* MiniGamesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04A07A430A75C4500E2D870 /* MiniGamesApp.swift */; };
 		C04A07A730A75C4500E2D870 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04A07A630A75C4500E2D870 /* ContentView.swift */; };
 		C04A07A930A75C4C00E2D870 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C04A07A830A75C4C00E2D870 /* Assets.xcassets */; };
 		C04A07AC30A75C4C00E2D870 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C04A07AB30A75C4C00E2D870 /* Preview Assets.xcassets */; };
@@ -16,8 +16,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		C04A07A130A75C4500E2D870 /* TapFrenzy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapFrenzy.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C04A07A430A75C4500E2D870 /* TapFrenzyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapFrenzyApp.swift; sourceTree = "<group>"; };
+		C04A07A130A75C4500E2D870 /* MiniGames.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MiniGames.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C04A07A430A75C4500E2D870 /* MiniGamesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniGamesApp.swift; sourceTree = "<group>"; };
 		C04A07A630A75C4500E2D870 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		C04A07A830A75C4C00E2D870 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C04A07AB30A75C4C00E2D870 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -39,7 +39,7 @@
 		C04A079830A75C4500E2D870 = {
 			isa = PBXGroup;
 			children = (
-				C04A07A330A75C4500E2D870 /* TapFrenzy */,
+				C04A07A330A75C4500E2D870 /* MiniGames */,
 				C04A07A230A75C4500E2D870 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -47,22 +47,22 @@
 		C04A07A230A75C4500E2D870 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C04A07A130A75C4500E2D870 /* TapFrenzy.app */,
+				C04A07A130A75C4500E2D870 /* MiniGames.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		C04A07A330A75C4500E2D870 /* TapFrenzy */ = {
+		C04A07A330A75C4500E2D870 /* MiniGames */ = {
 			isa = PBXGroup;
 			children = (
-				C04A07A430A75C4500E2D870 /* TapFrenzyApp.swift */,
+				C04A07A430A75C4500E2D870 /* MiniGamesApp.swift */,
 				C04A07A630A75C4500E2D870 /* ContentView.swift */,
 				C04A07B230A75C4C00E2D870 /* TapFrenzyView.swift */,
 				C04A07B430A75C4C00E2D870 /* LightItUpView.swift */,
 				C04A07A830A75C4C00E2D870 /* Assets.xcassets */,
 				C04A07AA30A75C4C00E2D870 /* Preview Content */,
 			);
-			path = TapFrenzy;
+			path = MiniGames;
 			sourceTree = "<group>";
 		};
 		C04A07AA30A75C4C00E2D870 /* Preview Content */ = {
@@ -76,9 +76,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C04A07A030A75C4500E2D870 /* TapFrenzy */ = {
+		C04A07A030A75C4500E2D870 /* MiniGames */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C04A07AF30A75C4C00E2D870 /* Build configuration list for PBXNativeTarget "TapFrenzy" */;
+			buildConfigurationList = C04A07AF30A75C4C00E2D870 /* Build configuration list for PBXNativeTarget "MiniGames" */;
 			buildPhases = (
 				C04A079D30A75C4500E2D870 /* Sources */,
 				C04A079E30A75C4500E2D870 /* Frameworks */,
@@ -88,9 +88,9 @@
 			);
 			dependencies = (
 			);
-			name = TapFrenzy;
-			productName = TapFrenzy;
-			productReference = C04A07A130A75C4500E2D870 /* TapFrenzy.app */;
+			name = MiniGames;
+			productName = MiniGames;
+			productReference = C04A07A130A75C4500E2D870 /* MiniGames.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -108,7 +108,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C04A079C30A75C4500E2D870 /* Build configuration list for PBXProject "TapFrenzy" */;
+			buildConfigurationList = C04A079C30A75C4500E2D870 /* Build configuration list for PBXProject "MiniGames" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -121,7 +121,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C04A07A030A75C4500E2D870 /* TapFrenzy */,
+				C04A07A030A75C4500E2D870 /* MiniGames */,
 			);
 		};
 /* End PBXProject section */
@@ -146,7 +146,7 @@
 				C04A07A730A75C4500E2D870 /* ContentView.swift in Sources */,
 				C04A07B330A75C4C00E2D870 /* TapFrenzyView.swift in Sources */,
 				C04A07B530A75C4C00E2D870 /* LightItUpView.swift in Sources */,
-				C04A07A530A75C4500E2D870 /* TapFrenzyApp.swift in Sources */,
+				C04A07A530A75C4500E2D870 /* MiniGamesApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -279,9 +279,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TapFrenzy/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MiniGames/Preview Content\"";
+				DEVELOPMENT_TEAM = C34YP7ZFZ7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mini Games";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -292,7 +294,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.test.TapFrenzy;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.MiniGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -307,9 +309,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TapFrenzy/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MiniGames/Preview Content\"";
+				DEVELOPMENT_TEAM = C34YP7ZFZ7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mini Games";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -320,7 +324,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.test.TapFrenzy;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.MiniGames;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -331,7 +335,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C04A079C30A75C4500E2D870 /* Build configuration list for PBXProject "TapFrenzy" */ = {
+		C04A079C30A75C4500E2D870 /* Build configuration list for PBXProject "MiniGames" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C04A07AD30A75C4C00E2D870 /* Debug */,
@@ -340,7 +344,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C04A07AF30A75C4C00E2D870 /* Build configuration list for PBXNativeTarget "TapFrenzy" */ = {
+		C04A07AF30A75C4C00E2D870 /* Build configuration list for PBXNativeTarget "MiniGames" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C04A07B030A75C4C00E2D870 /* Debug */,
