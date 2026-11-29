@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  TapFrenzy
+//  MiniGames
 //
 //  Created by Eranga Hansaja on 2026-11-13.
 //

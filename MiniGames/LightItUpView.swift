@@ -1,6 +1,6 @@
 //
 //  LightItUpView.swift
-//  TapFrenzy
+//  MiniGames
 //
 
 import SwiftUI
